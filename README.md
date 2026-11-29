@@ -93,7 +93,7 @@ I enjoy creating products that are beautiful, fast, and useful.
 
 📅 2024 – 2026
 
-⭐ **540 / 560 (96.4%)**
+⭐ **1157 / 1200 (96.4%)**
 
 Focused on:
 
