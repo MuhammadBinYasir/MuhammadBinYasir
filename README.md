@@ -33,9 +33,7 @@ Currently, I'm focused on:
 - 🚀 Building scalable Full Stack applications
 - 🤖 Exploring AI integrations with LLMs
 - ⚡ Learning advanced software engineering concepts
-- 📚 Preparing for Software Engineering university
 - 🌱 Contributing to open-source projects
-- 💼 Looking for Frontend / Full Stack Internship opportunities
 
 I enjoy creating products that are beautiful, fast, and useful.
 
