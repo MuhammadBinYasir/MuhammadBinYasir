@@ -1,127 +1,51 @@
-<div align="center">
+<h1 align="center">Hi, I'm Muhammad Bin Yasir 👋</h1>
 
-# Hi there 👋 I'm Muhammad Bin Yasir
+<p align="center">
+  <strong>Full-stack developer · BS Artificial Intelligence student at FAST-NUCES Islamabad</strong>
+</p>
 
-### 🚀 Full Stack Developer • Next.js Specialist • AI Builder
+<p align="center">
+  <a href="https://www.linkedin.com/in/muhammadbinyasir/"><strong>LinkedIn</strong></a> &nbsp;·&nbsp;
+  <a href="mailto:mbyasir5@gmail.com"><strong>Email</strong></a> &nbsp;·&nbsp;
+  <a href="https://github.com/MuhammadBinYasir?tab=repositories"><strong>All repositories</strong></a>
+</p>
 
-Building fast, scalable, and AI-powered web applications that solve real-world problems.
+I build web apps with TypeScript and Next.js. My recent projects explore how to count a quiz submission exactly once and how to personalize a news feed without making it repetitive.
 
-<br>
+## Featured projects
 
-<a href="https://linkedin.com/in/muhammadbinyasir">
-<img src="https://img.shields.io/badge/LinkedIn-0077B5?style=for-the-badge&logo=linkedin&logoColor=white"/>
-</a>
+| Project | What you can do | Explore |
+| :--- | :--- | :--- |
+| [**Quizee**](https://github.com/MuhammadBinYasir/Quizee) | Create timed quizzes, set attempt limits and see which questions students missed. | [App](https://quizee-five.vercel.app/) · [Grading logic](https://github.com/MuhammadBinYasir/Quizee/blob/main/lib/attempts.ts) |
+| [**EchoNews**](https://github.com/MuhammadBinYasir/EchoNews) | Build a daily newspaper from RSS feeds, read Gemini summaries and discover stories outside your usual topics. | [App](https://echo-news-black.vercel.app/) · [Recommendations](https://github.com/MuhammadBinYasir/EchoNews/blob/main/lib/recommendation.ts) |
+| [**Portfolia**](https://github.com/MuhammadBinYasir/Portfolia) | Import public GitHub projects, choose from four templates and publish a portfolio under your username. | [App](https://portfolia-phi-ebon.vercel.app/) · [GitHub importer](https://github.com/MuhammadBinYasir/Portfolia/blob/main/src/lib/github.ts) |
+| [**Talky**](https://github.com/MuhammadBinYasir/Talky) | Send friend requests, exchange messages in real time and see who's online. | [Socket.IO server](https://github.com/MuhammadBinYasir/Talky/blob/main/server/server.js) |
 
-<a href="https://github.com/MuhammadBinYasir">
-<img src="https://img.shields.io/badge/GitHub-181717?style=for-the-badge&logo=github"/>
-</a>
+The **Yasir Bhutta Learning Platform** combines Markdown lessons, interactive quizzes and progress tracking. The source code is private.
 
-<a href="mailto:mbyasir5@gmail.com">
-<img src="https://img.shields.io/badge/Email-EA4335?style=for-the-badge&logo=gmail&logoColor=white"/>
-</a>
+## Project experience
 
-</div>
+**December 2026 · [Quizee — reliable submissions](https://github.com/MuhammadBinYasir/Quizee/pull/6)**  
+I moved grading to the server and added a [database test](https://github.com/MuhammadBinYasir/Quizee/blob/main/tests/database.test.ts#L50-L60) for a tricky case. Two students submit a quiz, one request arrives twice, and the expected result is still two attempts.
 
----
+**October 2026 · [EchoNews — learning from feedback](https://github.com/MuhammadBinYasir/EchoNews/commit/845c5eb3cf1d4a79c538f1cccaffb923dcb31a73)**  
+I updated the recommendation logic so a like carries more weight than a click and older feedback gradually loses influence.
 
-# 👨‍💻 About Me
+**July 2026 · [Portfolia — publishing by username](https://github.com/MuhammadBinYasir/Portfolia/commit/711fcb0a70421a1ac690ef7ca5277dc60c4c956a)**  
+I added username-based publishing so each portfolio can have a shareable address like `/muhammad` without a custom domain.
 
-I'm a passionate self-taught developer from Pakistan who enjoys turning ideas into polished web applications.
+## Tools I use
 
-Currently, I'm focused on:
+- **Web** · TypeScript, JavaScript, React, Next.js, Tailwind CSS
+- **Backend & data** · Node.js, Express, Socket.IO, MongoDB, Supabase
+- **AI & tooling** · Python, Gemini API, OpenAI API, Git, Docker, Vercel
 
-- 🚀 Building scalable Full Stack applications
-- 🤖 Exploring AI integrations with LLMs
-- ⚡ Learning advanced software engineering concepts
-- 🌱 Contributing to open-source projects
+## How I use AI
 
-I enjoy creating products that are beautiful, fast, and useful.
+I used AI coding assistants to build **AI Portfolio Builder** and **AI Resume Builder**. I took responsibility for architecture, debugging, testing and deployment.
 
----
-
-# 🛠 Tech Stack
-
-## 💻 Languages
-
-`JavaScript` • `TypeScript` • `Java` • `PHP` • `HTML5` • `CSS3`
-
-## ⚛️ Frontend
-
-`React` • `Next.js` • `Tailwind CSS` • `Redux` • `Material UI` • `Shadcn UI`
-
-## 🚀 Backend
-
-`Node.js` • `Express.js` • `Next.js API Routes`
-
-## 🗄️ Database
-
-`MongoDB` • `MySQL` • `Prisma` • `Supabase`
-
-## 🔐 Authentication
-
-`Clerk` • `JWT` • `OAuth`
-
-## 🤖 AI
-
-`OpenAI API` • `Google Gemini API`
-
-## ⚒️ Tools
-
-`Git` • `GitHub` • `VS Code` • `Postman` • `Vercel` • `Docker` • `Figma`
+I used Codex and GPT-5.6 to help design, implement and document [Portfolia](https://github.com/MuhammadBinYasir/Portfolia#how-codex-and-gpt-56-were-used). Portfolia runs without an AI provider. [EchoNews](https://github.com/MuhammadBinYasir/EchoNews/blob/main/lib/edition.ts) uses Gemini to summarize articles and falls back to publisher excerpts when summaries are unavailable.
 
 ---
 
-# 🚀 Featured Projects
-
-| 🚀 Project | 📖 Description | 🛠️ Tech Stack |
-|------------|----------------|---------------|
-| 🌟 **AI Portfolio Builder** <br> *(🤖 Vibe Coded)* | AI-powered platform that generates personalized portfolio websites based on a user's skills, education, experience, and projects. Features secure authentication, multiple portfolio templates, responsive design, and AI-assisted content generation. | `Next.js` • `TypeScript` • `MongoDB` • `Node.js` • `Tailwind CSS` • `AI APIs` |
-| 📄 **AI Resume Builder** <br> *(🤖 Vibe Coded)* | An AI-powered resume builder that creates professional, ATS-friendly resumes with customizable templates, live preview, and export functionality. | `Next.js` • `TypeScript` • `Tailwind CSS` • `AI APIs` |
-| 📚 **Yasir Bhutta Learning Platform** | A modern e-learning platform offering structured programming courses, interactive quizzes, progress tracking, and Markdown-based lessons for an engaging learning experience. | `Next.js` • `TypeScript` • `MongoDB` • `Tailwind CSS` |
-| 🧠 **Quizee** | A full-stack quiz platform featuring secure authentication, quiz creation and management, analytics dashboard, user profiles, and responsive design. | `Next.js` • `TypeScript` • `MongoDB` • `Clerk` • `Tailwind CSS` |
-
-> 💡 **AI-Assisted Development:** The **AI Portfolio Builder** and **AI Resume Builder** were built using an AI-assisted (**Vibe Coding**) workflow. AI accelerated development, while I remained responsible for the architecture, feature implementation, debugging, testing, deployment, and overall engineering decisions.
----
-
-## 🎓 Education
-
-🏫 **Punjab Group of Colleges, Multan**
-
-**Intermediate in Computer Science (ICS)**
-
-📅 2024 – 2026
-
-⭐ **1157 / 1200 (96.4%)**
-
-Focused on:
-
-- Computer Science
-- Mathematics
-- Physics
-
----
-
-🏆 **Zamir Public School, Multan**
-
-**Matriculation (Science)**
-
-📅 2022 – 2024
-
-⭐ **1152 / 1200 (96%)**
-
-Core Subjects:
-
-- Mathematics
-- Physics
-- Chemistry
-- Computer Science
-
----
-
-<div align="center">
-
-### "Code. Learn. Build. Repeat."
-
-⭐ Thanks for visiting my profile!
-
-</div>
+**Working on education tools or recommendation systems?** I'd love to compare approaches. [Get in touch](mailto:mbyasir5@gmail.com) or open an issue on the relevant project.
